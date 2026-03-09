@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "ms-python.vscode-pylance",
+        "njpwerner.autodocstring",
+        "aaron-bond.better-comments",
+        "usernamehw.errorlens",
+        "ms-toolsai.jupyter",
+        "christian-kohler.path-intellisense",
+        "ms-python.python",
+        "ms-python.debugpy"
+    ]
+}

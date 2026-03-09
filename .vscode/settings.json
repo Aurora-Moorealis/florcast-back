@@ -1,5 +1,9 @@
 {
     "draw.folder.structure.exclude": [
         "**/env"
-    ]
+    ],
+    "python.analysis.typeCheckingMode": "standard",
+    "markdownlint.config": {
+        "first-line-heading": false
+    }
 }
