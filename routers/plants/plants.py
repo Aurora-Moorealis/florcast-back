@@ -1,4 +1,5 @@
-from fastapi import APIRouter, HTTPException, status, Query
+from fastapi import APIRouter, HTTPException, Query
+from fastapi.exceptions import HTTPException
 from typing import List, Any
 from app.models._Plant import Plant
 from app.services.__PlantService import PlantService
@@ -22,7 +23,7 @@ async def get_plant(plant_id: int = Query(..., ge=1)) -> Plant:
             return plant
     
     raise HTTPException(
-        status_code=status.HTTP_404_NOT_FOUND,
+        status_code=404,
         detail=f"Plant with ID {plant_id} not found"
     )
 
@@ -35,7 +36,7 @@ async def get_predictions() -> List[Datum]:
     
     if len(answer.data) == 0:
         raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
+            status_code=404,
             detail="No predictions found"
         )
     

@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.config import settings
-from app.routers import plants
+from routers import ROUTERS
 
 app = FastAPI(
     title=settings.APP_NAME,
@@ -19,9 +19,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Include routers
-app.include_router(plants.router, tags=["plants"])
-
 @app.get("/")
 async def root():
     """Root endpoint"""
@@ -33,8 +30,5 @@ async def root():
         "description": app.description
     }
 
-
-@app.get("/health")
-async def health_check():
-    """Health check endpoint"""
-    return {"status": "healthy"}
+for router in ROUTERS:
+    app.include_router(router)

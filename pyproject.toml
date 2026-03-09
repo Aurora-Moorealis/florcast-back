@@ -1,0 +1,61 @@
+[project]
+name = "florcast-back"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.135.1",
+    "fastapi-limiter>=0.2.0",
+    "fastapi-socketio>=0.0.10",
+    "geopandas>=1.1.2",
+    "geopolars>=0.1.0a4",
+    "geopy>=2.4.1",
+    "gunicorn>=25.1.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "polars>=1.38.1",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.11.0",
+    "pytest>=9.0.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.32.5",
+    "schedule>=1.2.2",
+    "shapely>=2.1.2",
+    "uvicorn>=0.41.0",
+]
+
+[dependency-groups]
+data-analisys = [
+    "geopandas>=1.1.2",
+    "geopolars>=0.1.0a4",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "polars>=1.38.1",
+]
+framework = [
+    "fastapi>=0.135.1",
+    "fastapi-limiter>=0.2.0",
+    "fastapi-socketio>=0.0.10",
+]
+geography = [
+    "geopy>=2.4.1",
+    "shapely>=2.1.2",
+]
+security = [
+    "pyjwt>=2.11.0",
+    "python-dotenv>=1.2.2",
+]
+server = [
+    "gunicorn>=25.1.0",
+    "uvicorn>=0.41.0",
+]
+utilities = [
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+]
+webscrapping = [
+    "beautifulsoup4>=4.14.3",
+]

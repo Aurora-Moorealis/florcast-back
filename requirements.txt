@@ -1,18 +1,24 @@
-fastapi==0.115.5
-uvicorn[standard]==0.32.1
-gunicorn==23.0.0
-pydantic==2.10.3
-pydantic-settings==2.6.1
-python-dotenv==1.0.1
-requests==2.32.5
-bs4==0.0.2
+fastapi # API Framework
+fastapi_socketio # Easier way to manage websockets with fastapi
+fastapi_limiter # Easier way to manage api request limits with fastapi
+pyjwt # Json Web Tokens for python
+pytest # Individual Testing
+schedule # Programm instructions to be executed on a hour
+uvicorn[standard]==0.32.1 # Local server, old version
+gunicorn==23.0.0 # Local server, best than uvicorn
+pydantic==2.10.3 # BaseModels for fastapi and more utilities
+pydantic-settings==2.6.1 # Pydantic settings
+python-dotenv==1.0.1 # Python Global Environments
+requests==2.32.5 # HTTP/HTTPS Requests
+beautifulsoup4==4.14.3 # WebScrapping
 
 # Data analysis and manipulation
-pandas==2.2.3
-geopandas==1.1.1
-numpy==2.1.3
-matplotlib==3.10.6
+polars # Data analysis, It's like pandas but fastest
+geopolars # Future geolocalization (Don't use for now)
+geopandas==1.1.1 # Geolocalization
+numpy==2.1.3 # Numbers calculator
+matplotlib==3.10.6 # Math library
 
 # Geography and geolocation
-geopy==2.4.1
-shapely==2.0.6
+geopy==2.4.1 # Geographic python library
+shapely==2.0.6 # Planar geometric objects
