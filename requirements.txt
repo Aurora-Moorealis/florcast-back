@@ -1,6 +1,5 @@
 fastapi # API Framework
 fastapi_socketio # Easier way to manage websockets with fastapi
-fastapi_limiter # Easier way to manage api request limits with fastapi
 pyjwt # Json Web Tokens for python
 pytest # Individual Testing
 schedule # Programm instructions to be executed on a hour
