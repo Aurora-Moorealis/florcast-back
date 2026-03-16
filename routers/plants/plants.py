@@ -1,9 +1,8 @@
 from fastapi import APIRouter, HTTPException, Query
 from fastapi.exceptions import HTTPException
 from typing import List, Any
-from src.models._Plant import Plant
-from src.perenual.services.__PlantService import PlantService
-from src.models import PerenualSpeciesRequest, Datum
+from src.perenual.services import PlantService
+from src.perenual.models import PerenualSpeciesRequest, Datum, Plant
 
 router = APIRouter()
 plant_service = PlantService()
